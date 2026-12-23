@@ -1,8 +1,9 @@
-# 松林初雪 · Pine Christmas Tree
+# 松林初雪 · Pine Christmas Tree 🎄
 
-打开声音，听一段《铃儿响叮当》，看雪花飘过松绿的圣诞树，烟花在树梢两侧绽放。
+一棵会下雪、放烟花的音乐圣诞树。<br>
+A musical Christmas tree with falling snow and fireworks.
 
-**[在线体验](https://diplay.ink/christmas/free)** · [定制样片](https://diplay.ink/christmas/sample/violet) · [使用许可](./LICENSE)
+**[在线体验 Live Demo](https://diplay.ink/christmas/free)** · [定制样片 Preview](https://diplay.ink/christmas/sample/violet) · [使用许可 License](./LICENSE)
 
 <img src="./assets/pine-poster.jpg" width="270" alt="松绿色圣诞树、金色灯带与夜空中的烟花">
 
@@ -10,7 +11,7 @@
 
 在仓库首页选择 **Code → Download ZIP**，解压后双击 `index.html` 即可观看。保留同目录下的脚本、样式和 `assets` 文件夹。页面无需安装依赖，离线也能播放。访问外部链接需要联网。
 
-浏览器限制有声自动播放时，点金色喇叭按钮即可开声。空间足够时，按钮也会显示「开启声音」。播放栏会自动收起，右上角保留「去定制」。轻点画面可以显示或隐藏操作。开启减少动态效果或省流量模式后，点播放开始欣赏。
+如果没有声音，点金色喇叭按钮就能听到《铃儿响叮当》。空间足够时，按钮也会显示「开启声音」。播放栏会自动收起，右上角保留「去定制」。轻点画面可以显示或隐藏操作。开启减少动态效果或省流量模式后，点播放开始欣赏。
 
 ## 修改跳转地址
 
@@ -23,9 +24,11 @@
 
 将任一地址改为 `''` 可以隐藏对应入口。只有主动点击才会在当前窗口打开链接。下方的原作者署名和项目链接独立于这两个入口。
 
-## 使用许可
+## 使用许可 · License
 
-可免费使用、修改和商用。发布时须保留署名和原项目链接，如 [来财 · 松林初雪](https://github.com/laicai-studio/pine-christmas-tree)。分发源码时须附上 [LICENSE](./LICENSE)。
+可免费使用、修改和商用。发布原作或修改版时，须保留署名和原项目链接，如 [来财 · 松林初雪](https://github.com/laicai-studio/pine-christmas-tree)。分发源码或其主要部分时须附上 [LICENSE](./LICENSE)。
+
+Free to use and modify, even for commercial projects. When sharing any version, credit 来财 (Laicai) and link to the [original project](https://github.com/laicai-studio/pine-christmas-tree). Include the [LICENSE](./LICENSE) when distributing all or a substantial part of the source code.
 
 ## 网页与素材
 
