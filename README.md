@@ -2,7 +2,7 @@
 
 打开声音，听一段《铃儿响叮当》，看雪花飘过松绿的圣诞树，烟花在树梢两侧绽放。
 
-[在线欣赏](https://diplay.ink/christmas/free) · [定制样片](https://diplay.ink/christmas/sample/violet) · [使用许可](./LICENSE)
+**[在线体验](https://diplay.ink/christmas/free)** · [定制样片](https://diplay.ink/christmas/sample/violet) · [使用许可](./LICENSE)
 
 <img src="./assets/pine-poster.jpg" width="270" alt="松绿色圣诞树、金色灯带与夜空中的烟花">
 
@@ -25,9 +25,7 @@
 
 ## 使用许可
 
-允许修改和商用。对外发布时须保留作者署名和原项目链接，具体条件见 [LICENSE](./LICENSE)。可直接使用以下署名。
-
-> 松林初雪 · 来财（laicai-studio） · [GitHub 原项目](https://github.com/laicai-studio/pine-christmas-tree)
+可免费使用、修改和商用。发布时须保留署名和原项目链接，如 [来财 · 松林初雪](https://github.com/laicai-studio/pine-christmas-tree)。分发源码时须附上 [LICENSE](./LICENSE)。
 
 ## 网页与素材
 
