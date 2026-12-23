@@ -3,7 +3,7 @@
 一棵会下雪、放烟花的音乐圣诞树。<br>
 A musical Christmas tree with falling snow and fireworks.
 
-**[在线体验 Live Demo](https://diplay.ink/christmas/free)** · [定制样片 Preview](https://diplay.ink/christmas/sample/violet) · [使用许可 License](./LICENSE)
+**[在线体验 Live Demo](https://diplay.ink/christmas/free)** · [使用许可 License](./LICENSE)
 
 <img src="./assets/pine-poster.jpg" width="270" alt="松绿色圣诞树、金色灯带与夜空中的烟花">
 
