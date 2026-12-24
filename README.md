@@ -3,15 +3,9 @@
 一棵会下雪、放烟花的音乐圣诞树。<br>
 A musical Christmas tree with falling snow and fireworks.
 
-**[在线体验 Live Demo](https://diplay.ink/christmas/free)** · [使用许可 License](./LICENSE)
+**[在线体验 Live Demo](https://diplay.ink/christmas/free) · [🎁 免费领取特效合集](https://pan.quark.cn/s/9d5629eed196) · [使用许可 License](./LICENSE)**
 
-<img src="./assets/pine-poster.jpg" width="270" alt="松绿色圣诞树、金色灯带与夜空中的烟花">
-
-## 🎁 更多圣诞跨年特效
-
-整理了 22 款圣诞树、浪漫烟花、跨年倒计时等网页特效，包含有声视频、在线体验、GitHub 源码链接和新手教程。
-
-**[免费领取特效合集 ↗](https://pan.quark.cn/s/9d5629eed196)**
+<a href="https://diplay.ink/christmas/free"><img src="./assets/pine-poster.jpg" width="270" alt="点击体验《松林初雪》：松绿色圣诞树、金色灯带与夜空中的烟花"></a>
 
 ## 打开网页
 
