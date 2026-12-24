@@ -7,6 +7,12 @@ A musical Christmas tree with falling snow and fireworks.
 
 <img src="./assets/pine-poster.jpg" width="270" alt="松绿色圣诞树、金色灯带与夜空中的烟花">
 
+## 🎁 更多圣诞跨年特效
+
+整理了 22 款圣诞树、浪漫烟花、跨年倒计时等网页特效，包含有声视频、在线体验、GitHub 源码链接和新手教程。
+
+**[免费领取特效合集 ↗](https://pan.quark.cn/s/9d5629eed196)**
+
 ## 打开网页
 
 在仓库首页选择 **Code → Download ZIP**，解压后双击 `index.html` 即可观看。保留同目录下的脚本、样式和 `assets` 文件夹。页面无需安装依赖，离线也能播放。访问外部链接需要联网。
